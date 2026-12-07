@@ -1,3 +1,5 @@
+<img width="1672" height="941" alt="a_clean_modern_ui_dashboard_screenshot_of_a_financ" src="https://github.com/user-attachments/assets/fb95f7ce-c5f4-45b3-8296-51a93c297999" />
+<img width="1672" height="941" alt="a_wide_clean_saas_dashboard_ui_screenshot_for_ge" src="https://github.com/user-attachments/assets/93434761-d499-486a-a1a5-f7bcb9c864b2" />
 <!-- Profile README | github.com/guilhermemorais23 -->
 
 <div align="center">
