@@ -45,10 +45,10 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=guilhermemorais23&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guilhermemorais23&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=guilhermemorais23&theme=tokyonight" alt="Resumo de atividade do GitHub" />
 
-<img src="https://streak-stats.demolab.com?user=guilhermemorais23&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=guilhermemorais23&theme=tokyonight" height="165" alt="Estatísticas do GitHub" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=guilhermemorais23&theme=tokyonight" height="165" alt="Linguagens mais usadas" />
 
 </div>
 
