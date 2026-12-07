@@ -33,7 +33,7 @@
 ## Projetos
 
 - [GerenciadorOS 2.0](https://github.com/guilhermemorais23/GerenciadorOS-2.0) — Sistema de gestão de ordens de serviço
-- [Gestão de Fazenda](https://github.com/guilhermemorais23/gestao-fazenda) — Sistema de gestão rural
+- [Finanças Casal](https://github.com/guilhermemorais23/financas-casal) — Aplicação para organização e acompanhamento das finanças de casal
 - [Portfólio](https://github.com/guilhermemorais23/portifolio) — Projetos pessoais
 
 ## GitHub
