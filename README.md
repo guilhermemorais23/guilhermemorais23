@@ -33,7 +33,8 @@
 ## Projetos
 
 - [GerenciadorOS 2.0](https://github.com/guilhermemorais23/GerenciadorOS-2.0) — Sistema de gestão de ordens de serviço
-- [Finanças Casal](https://github.com/guilhermemorais23/financas-casal) — Aplicação para organização e acompanhamento das finanças de casal
+- [PAR — Finanças em grupo](https://github.com/guilhermemorais23/financas-casal) — Aplicação para casal, família e amigos organizarem saldos individuais e do grupo, contas, cartões, metas e orçamento. Desenvolvido com React, Vite, TypeScript, Node.js, Express e Firebase.
+  - [Acessar aplicação](https://par-projeto.web.app)
 - [Portfólio](https://github.com/guilhermemorais23/portifolio) — Projetos pessoais
 
 ## GitHub
