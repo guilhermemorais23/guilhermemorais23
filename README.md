@@ -35,7 +35,7 @@ Aplicação desenvolvida para ajudar casal, família e amigos a terem melhor con
 O PAR foi criado para facilitar a organização financeira em grupo e **não possui finalidade lucrativa**. O projeto tem usuários ativos.
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/fb95f7ce-c5f4-45b3-8296-51a93c297999" width="760" alt="Dashboard demonstrativo do PAR com dados fictícios" />
+  <img src="./assets/par-dashboard-demo.svg" width="760" alt="Dashboard demonstrativo do PAR com dados fictícios" />
 </div>
 
 **Stack:** React · Vite · TypeScript · Node.js · Express · Firebase (Firestore e Authentication)
@@ -55,7 +55,7 @@ A plataforma ajuda a organizar operações e equipes, incluindo:
 - Envio do PDF ao cliente por WhatsApp e e-mail
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/93434761-d499-486a-a1a5-f7bcb9c864b2" width="760" alt="Dashboard demonstrativo do GerenciadorOS com dados fictícios" />
+  <img src="./assets/gerenciadoros-dashboard-demo.svg" width="760" alt="Dashboard demonstrativo do GerenciadorOS com dados fictícios" />
 </div>
 
 O sistema está em uso por empresas reais. O repositório GerenciadorOS 2.0 documenta a evolução do produto para uma estrutura SaaS multiempresa.
