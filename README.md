@@ -73,7 +73,7 @@ Git · GitHub · Vitest
 
 Meu foco é aprofundar conhecimentos em engenharia de software e construir sistemas bem estruturados, seguros e escaláveis, especialmente nas seguintes áreas:
 
-- **Arquitetura de software:** organização de aplicações, separação de responsabilidades e decisões arquiteturais.
+- **Arquitetura de software e System Design:** desenho de sistemas, definição de componentes, APIs, bancos de dados, fluxos de comunicação, escalabilidade e decisões arquiteturais.
 - **Backend e APIs:** desenvolvimento de serviços, regras de negócio, integrações e comunicação entre sistemas.
 - **Engenharia de dados:** modelagem, persistência, consultas e consistência de dados.
 - **Segurança:** autenticação, autorização, gestão de permissões e proteção de informações.
