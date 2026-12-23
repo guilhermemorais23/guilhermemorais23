@@ -1,42 +1,25 @@
-<!-- Profile README | github.com/guilhermemorais23 -->
+# Engenheiro de Software
 
-<div align="center">
+Desenvolvo aplicações web, APIs e sistemas que resolvem problemas reais. Tenho experiência prática construindo e mantendo soluções utilizadas por empresas, com foco em desenvolvimento Full Stack, arquitetura e qualidade de software.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Guilherme+Morais;Engenheiro+de+Software;Full+Stack+Developer" alt="Guilherme Morais — Engenheiro de Software" />
-
-<p>
-  Engenheiro de Software focado em desenvolvimento Full Stack.
-  <br />
-  Construo aplicações web, APIs e sistemas que resolvem problemas reais.
-</p>
-
-<p>
-  <a href="https://github.com/guilhermemorais23">GitHub</a> ·
-  <a href="https://guilhermemorais23.github.io/portifolio/">Portfólio</a>
-</p>
-
-</div>
+[GitHub](https://github.com/guilhermemorais23) · [Portfólio](https://guilhermemorais23.github.io/portifolio/)
 
 ---
 
 ## Sobre mim
 
-- Engenheiro de Software com foco em aplicações Full Stack
-- Experiência prática desenvolvendo e mantendo sistemas utilizados por empresas
-- Atuação com aplicações web, APIs, bancos de dados e integrações
-- Interesse em arquitetura de software, IA aplicada, RAG, agentes e cloud AWS
+- Engenheiro de Software com foco em desenvolvimento Full Stack.
+- Experiência prática desenvolvendo e mantendo sistemas utilizados por empresas.
+- Atuação com aplicações web, APIs, bancos de dados e integrações.
+- Interesse em arquitetura de software, IA aplicada, RAG, agentes e cloud AWS.
 
 ## Projetos em destaque
 
 ### [PAR — Finanças em grupo](https://github.com/guilhermemorais23/financas-casal)
 
-Aplicação desenvolvida para ajudar casal, família e amigos a terem melhor controle das finanças compartilhadas. Cada pessoa acompanha seu saldo individual e o do grupo, com contas, cartões, metas e orçamento em um só lugar.
+Aplicação desenvolvida para ajudar casais, famílias e amigos a organizar suas finanças compartilhadas. Cada pessoa acompanha seu saldo individual e o do grupo, com contas, cartões, metas e orçamento em um só lugar.
 
 O PAR foi criado para facilitar a organização financeira em grupo e **não possui finalidade lucrativa**. O projeto tem usuários ativos.
-
-<div align="center">
-  <img src="./assets/par-dashboard-demo.svg" width="760" alt="Dashboard demonstrativo do PAR com dados fictícios" />
-</div>
 
 **Stack:** React · Vite · TypeScript · Node.js · Express · Firebase (Firestore e Authentication)
 
@@ -54,10 +37,6 @@ A plataforma ajuda a organizar operações e equipes, incluindo:
 - Assinatura do cliente no relatório
 - Envio do PDF ao cliente por WhatsApp e e-mail
 
-<div align="center">
-  <img src="./assets/gerenciadoros-dashboard-demo.svg" width="760" alt="Dashboard demonstrativo do GerenciadorOS com dados fictícios" />
-</div>
-
 O sistema está em uso por empresas reais. O repositório GerenciadorOS 2.0 documenta a evolução do produto para uma estrutura SaaS multiempresa.
 
 **Stack da versão 2.0 em desenvolvimento:** Next.js · React · TypeScript · Node.js · Fastify · Prisma · SQLite · Vitest
@@ -70,11 +49,25 @@ Site pessoal bilíngue (Português e Inglês) para apresentar projetos e experi�
 
 [Acessar portfólio](https://guilhermemorais23.github.io/portifolio/)
 
+---
+
 ## Tecnologias
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=javascript,typescript,react,nextjs,nodejs,express,fastify,html,css,postgres,mongodb,sqlite,firebase,supabase,git,github&perline=8" alt="Tecnologias e ferramentas" />
-</div>
+**Frontend**
+
+JavaScript · TypeScript · React · Next.js · HTML · CSS
+
+**Backend**
+
+Node.js · Express · Fastify
+
+**Bancos de dados e serviços**
+
+PostgreSQL · MongoDB · SQLite · Firebase · Supabase
+
+**Ferramentas**
+
+Git · GitHub · Vitest
 
 ## Foco técnico
 
@@ -82,25 +75,28 @@ Site pessoal bilíngue (Português e Inglês) para apresentar projetos e experi�
 - Autenticação, autorização e controle de acesso
 - Modelagem e integração com bancos de dados
 - Arquitetura de aplicações e sistemas multiempresa
-- Integração de relatórios PDF, assinaturas e comunicação com clientes
+- Geração de relatórios PDF, assinaturas e comunicação com clientes
 - IA aplicada: RAG e agentes
 - Fundamentos de cloud AWS
 
 ## GitHub
 
 <div align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=guilhermemorais23&theme=tokyonight" alt="Resumo de atividade do GitHub" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=guilhermemorais23&theme=github_dark" alt="Resumo de atividade do GitHub" />
+
 <br />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=guilhermemorais23&theme=tokyonight" height="165" alt="Estatísticas do GitHub" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=guilhermemorais23&theme=tokyonight" height="165" alt="Linguagens mais usadas" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=guilhermemorais23&theme=github_dark" height="165" alt="Estatísticas do GitHub" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=guilhermemorais23&theme=github_dark" height="165" alt="Linguagens mais usadas" />
+
 </div>
+
+---
 
 ## Contato
 
-<div align="center">
-<a href="https://github.com/guilhermemorais23">GitHub</a> ·
-<a href="https://guilhermemorais23.github.io/portifolio/">Portfólio</a>
-</div>
+[GitHub](https://github.com/guilhermemorais23) · [Portfólio](https://guilhermemorais23.github.io/portifolio/)
 
 ---
 
