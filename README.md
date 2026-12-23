@@ -59,7 +59,7 @@ JavaScript · TypeScript · React · Next.js · HTML · CSS
 
 **Backend**
 
-Node.js · Express · Fastify
+Python · FastAPI · Node.js · Express · Fastify
 
 **Bancos de dados e serviços**
 
@@ -71,13 +71,15 @@ Git · GitHub · Vitest
 
 ## Foco técnico
 
-- Desenvolvimento Full Stack e APIs REST
-- Autenticação, autorização e controle de acesso
-- Modelagem e integração com bancos de dados
-- Arquitetura de aplicações e sistemas multiempresa
-- Geração de relatórios PDF, assinaturas e comunicação com clientes
-- IA aplicada: RAG e agentes
-- Fundamentos de cloud AWS
+Meu foco é aprofundar conhecimentos em engenharia de software e construir sistemas bem estruturados, seguros e escaláveis, especialmente nas seguintes áreas:
+
+- **Arquitetura de software:** organização de aplicações, separação de responsabilidades e decisões arquiteturais.
+- **Backend e APIs:** desenvolvimento de serviços, regras de negócio, integrações e comunicação entre sistemas.
+- **Engenharia de dados:** modelagem, persistência, consultas e consistência de dados.
+- **Segurança:** autenticação, autorização, gestão de permissões e proteção de informações.
+- **Sistemas escaláveis:** processamento assíncrono, mensageria e comunicação entre serviços.
+- **Inteligência artificial aplicada:** exploração de LLMs, RAG e agentes.
+- **Cloud e infraestrutura:** fundamentos de AWS, deploy, observabilidade e confiabilidade de aplicações.
 
 ## GitHub
 
