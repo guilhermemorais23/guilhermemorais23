@@ -1,132 +1,123 @@
-# Guilherme Morais — Desenvolvedor Full Stack
-
-Desenvolvo aplicações web, APIs e sistemas que resolvem problemas reais — e que empresas usam e pagam para manter no ar.
-
-**2 clientes pagantes** · sistemas em uso real todos os dias · app no ar com usuários ativos · João Pessoa/PB (GMT-3), aberto a oportunidades remotas PJ/contrato no Brasil e no exterior.
-
-[LinkedIn](https://www.linkedin.com/in/guilherme-morais-fullstack/) · [Portfólio](https://guilhermemorais23.github.io/portfolio/) · [E-mail](mailto:guilherme.morais23@outlook.com)
-
----
-
-## Sobre mim
-
-- Desenvolvedor desde 2022, com foco em desenvolvimento Full Stack: aplicações web, APIs REST, bancos de dados e integrações.
-- Atuei como desenvolvedor na Nortec (fev/2026 a nov/2026), com React, TypeScript e PostgreSQL.
-- Construo e mantenho produtos próprios usados por clientes reais — do levantamento do problema ao deploy e à manutenção.
-- Interesse em arquitetura de software, IA aplicada, RAG, agentes e cloud AWS.
-
-## Produtos com clientes pagantes
-
-### GerenciadorOS — sistema sob medida para a Sertech
-
-Sistema de gestão de ordens de serviço feito sob medida para a **Sertech**, empresa que o usa na operação diária: cadastro e acompanhamento de ordens de serviço, clientes e técnicos, notificações automáticas pelo WhatsApp, relatórios em PDF e dashboard com métricas e status em tempo real.
-
-**Stack:** Node.js · Express · PostgreSQL (Supabase) · WhatsApp API · Render · Vercel
-
-_Repositório privado — demo navegável no [portfólio](https://guilhermemorais23.github.io/portfolio/)._
-
-### OSmart (GerenciadorOS 2.0) — SaaS para prestadores de serviço
-
-A evolução do GerenciadorOS como **SaaS multiempresa** para prestadores de serviço em geral — elétrica, ar-condicionado e outros ramos. Cada empresa vê só os próprios dados: orçamentos, ordens de serviço, agenda, equipe e recebimentos. Hoje tem um **cliente pagante mensal** da área de ar-condicionado.
-
-**Stack:** Next.js · React · TypeScript · Node.js · Fastify · Prisma · Vitest
-
-_Repositório privado — demo navegável no [portfólio](https://guilhermemorais23.github.io/portfolio/)._
-
-## Projetos em destaque
-
-### [PAR — Finanças em grupo](https://github.com/guilhermemorais23/par-financas-grupo)
-
-Aplicação para casais, famílias e amigos organizarem as finanças compartilhadas: cada pessoa acompanha o próprio saldo e o do grupo, com contas, cartões, metas e orçamento em um só lugar. No ar, com usuários ativos.
-
-**Stack:** React · Vite · TypeScript · Node.js · Express · Firebase (Firestore e Authentication)
-
-[Aplicação online](https://par-projeto.web.app) · [Repositório](https://github.com/guilhermemorais23/par-financas-grupo)
-
-### [Prospecta PB](https://github.com/guilhermemorais23/prospecta-pb)
-
-MVP para encontrar empresas sem site em João Pessoa e na Paraíba, abordar pelo WhatsApp com questionário de briefing e gerar automaticamente uma prévia de landing page para fechar a venda de sites e sistemas.
-
-### [Vagas de emprego](https://github.com/guilhermemorais23/vagas-de-emprego)
-
-Sistema pessoal em Python para guardar currículos e candidaturas: cada vaga gera o currículo em PDF adaptado às palavras-chave dela, com painel de ritmo de candidaturas e vagas sem resposta.
-
-### [skill-estudar](https://github.com/guilhermemorais23/skill-estudar)
-
-Skill de Claude Code para aprender programando um projeto seu, na mão: descobre o que você ainda não sabe, monta um plano curto e acompanha enquanto você escreve o código — a IA é mentora, não escreve por você.
-
-### [Verdejar](https://github.com/guilhermemorais23/verdejar)
-
-Treino e dieta num lugar só: PWA em Next.js + Supabase, com medidas caseiras e linguagem para quem está começando.
-
-### [Portfólio](https://github.com/guilhermemorais23/portfolio)
-
-Site pessoal bilíngue (Português e Inglês) com projetos e experiência, em Astro e Tailwind CSS, publicado no GitHub Pages.
-
-[Acessar portfólio](https://guilhermemorais23.github.io/portfolio/)
-
----
-
-## Tecnologias
-
-**Frontend**
-
-JavaScript · TypeScript · React · Next.js · HTML · CSS
-
-**Backend**
-
-Node.js · Express · Fastify · Python · APIs REST
-
-**Bancos de dados e serviços**
-
-PostgreSQL · Supabase · Firebase · SQLite · MongoDB
-
-**Integrações e ferramentas**
-
-WhatsApp API · AWS · Git · GitHub · Vitest · Docker
-
-## Foco técnico
-
-- **Arquitetura de software e System Design:** desenho de sistemas, componentes, APIs, bancos de dados, escalabilidade e decisões arquiteturais.
-- **Backend e APIs:** serviços, regras de negócio, integrações e comunicação entre sistemas.
-- **Engenharia de dados:** modelagem, persistência, consultas e consistência de dados.
-- **Segurança:** autenticação, autorização, gestão de permissões e proteção de informações.
-- **Inteligência artificial aplicada:** LLMs, RAG e agentes.
-- **Cloud e infraestrutura:** AWS, deploy, observabilidade e confiabilidade.
-
-## GitHub
-
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=guilhermemorais23&theme=github_dark" alt="Resumo de atividade do GitHub" />
+# Guilherme Morais
 
-<br />
+### Desenvolvedor Full Stack
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=guilhermemorais23&theme=github_dark" height="165" alt="Estatísticas do GitHub" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=guilhermemorais23&theme=github_dark" height="165" alt="Linguagens mais usadas" />
+Aplicações web, APIs REST e sistemas de gestão usados por empresas reais — e mantidos por clientes pagantes.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-morais-fullstack/)
+[![Portfólio](https://img.shields.io/badge/Portfólio-111827?style=for-the-badge&logo=astro&logoColor=white)](https://guilhermemorais23.github.io/portfolio/)
+[![E-mail](https://img.shields.io/badge/E--mail-374151?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:guilherme.morais23@outlook.com)
+
+João Pessoa, Paraíba, Brasil (GMT-3) · Aberto a oportunidades remotas PJ/contrato no Brasil e no exterior
 
 </div>
 
 ---
 
-## Contato
+| Experiência | Clientes pagantes | Em produção | Foco |
+| :---: | :---: | :---: | :---: |
+| Desenvolvedor desde 2022 | 2 | Sistemas em uso diário + app com usuários ativos | Full Stack · APIs · SaaS |
 
-[LinkedIn](https://www.linkedin.com/in/guilherme-morais-fullstack/) · [Portfólio](https://guilhermemorais23.github.io/portfolio/) · [E-mail](mailto:guilherme.morais23@outlook.com)
+## Sobre
 
-Aberto a oportunidades remotas PJ/contrato no Brasil e no exterior.
+Desenvolvedor Full Stack com atuação em empresa de software e como freelancer, construindo produtos do levantamento do problema ao deploy e à manutenção. Atuei como desenvolvedor na **Nortec** (fev/2026 a nov/2026), com React, TypeScript e PostgreSQL.
+
+Meu trabalho recente concentra-se em sistemas de gestão para prestadores de serviço: ordens de serviço, orçamentos, agenda, equipes, recebimentos e integrações com WhatsApp.
+
+## Produtos com clientes pagantes
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### GerenciadorOS
+
+**Sistema sob medida para a Sertech**
+
+Gestão de ordens de serviço usada na operação diária da empresa: ordens, clientes e técnicos, notificações automáticas pelo WhatsApp, relatórios em PDF e dashboard em tempo real.
+
+`Node.js` `Express` `PostgreSQL` `Supabase` `WhatsApp API`
+
+_Repositório privado — [demo no portfólio](https://guilhermemorais23.github.io/portfolio/)_
+
+</td>
+<td width="50%" valign="top">
+
+### OSmart · GerenciadorOS 2.0
+
+**SaaS multiempresa para prestadores de serviço**
+
+A evolução do GerenciadorOS para elétrica, ar-condicionado e outros serviços de campo: orçamentos, ordens de serviço, agenda, equipe e recebimentos, com isolamento de dados por empresa. Cliente pagante mensal ativo.
+
+`Next.js` `React` `TypeScript` `Node.js` `Fastify` `Prisma`
+
+_Repositório privado — [demo no portfólio](https://guilhermemorais23.github.io/portfolio/)_
+
+</td>
+</tr>
+</table>
+
+## Projetos em destaque
+
+| Projeto | Descrição | Stack |
+| :--- | :--- | :--- |
+| **[PAR — Finanças em grupo](https://github.com/guilhermemorais23/par-financas-grupo)** · [online](https://par-projeto.web.app) | Finanças compartilhadas para casais, famílias e amigos: saldos individuais e do grupo, contas, cartões, metas e orçamento. No ar, com usuários ativos. | React · TypeScript · Node.js · Firebase |
+| **[Prospecta PB](https://github.com/guilhermemorais23/prospecta-pb)** | Encontra empresas sem site na Paraíba, aborda pelo WhatsApp com briefing e gera prévia de landing page com IA. | JavaScript · Node.js · WhatsApp · IA |
+| **[Vagas de emprego](https://github.com/guilhermemorais23/vagas-de-emprego)** | Sistema pessoal que gera currículo em PDF adaptado às palavras-chave de cada vaga e acompanha candidaturas. | Python · Automação |
+| **[skill-estudar](https://github.com/guilhermemorais23/skill-estudar)** | Skill de Claude Code para aprender programando na mão: a IA mentora, você escreve o código. | Claude Code · IA |
+| **[Verdejar](https://github.com/guilhermemorais23/verdejar)** | Treino e dieta em um só lugar, com medidas caseiras e linguagem para quem está começando. | Next.js · Supabase · PWA |
+| **[Portfólio](https://github.com/guilhermemorais23/portfolio)** · [online](https://guilhermemorais23.github.io/portfolio/) | Site pessoal bilíngue (PT/EN) com projetos, experiência e contato. | Astro · Tailwind CSS · TypeScript |
+
+## Tecnologias
+
+**Frontend**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+**Dados e serviços**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+## Foco técnico
+
+- **Arquitetura e System Design** — desenho de sistemas, APIs, bancos de dados e decisões de escalabilidade
+- **Backend e integrações** — regras de negócio, APIs REST, WhatsApp, e-mail e geração de documentos
+- **Dados** — modelagem, migrations, consultas e consistência em PostgreSQL
+- **Segurança** — autenticação, autorização e permissões por papel
+- **IA aplicada** — LLMs, RAG e agentes em produtos reais
+- **Cloud e deploy** — AWS, Render, Railway, Firebase e Cloudflare, com CI/CD no GitHub Actions
 
 ---
 
 ## In English
 
-Full Stack developer since 2022, based in João Pessoa, Brazil (GMT-3). I build web applications, REST APIs and systems that real companies use — and pay for. Two paying clients today: a custom service-order system built for Sertech, and OSmart (GerenciadorOS 2.0), a multi-tenant SaaS for service providers with a monthly paying client. I also maintain PAR, a group-finance app live with active users.
+Full Stack developer since 2022, based in João Pessoa, Brazil (GMT-3). I build web applications, REST APIs and management systems that real companies use — and pay for. Two paying clients today: GerenciadorOS, a custom service-order system built for Sertech, and OSmart (GerenciadorOS 2.0), a multi-tenant SaaS for service providers with a monthly paying client. I also maintain PAR, a group-finance app live with active users.
 
-Core stack: JavaScript · TypeScript · Node.js · React · Next.js · Python · PostgreSQL · Supabase · Firebase · WhatsApp API · AWS.
-
-Open to remote contract opportunities in Brazil and internationally. [LinkedIn](https://www.linkedin.com/in/guilherme-morais-fullstack/) · [Portfolio](https://guilhermemorais23.github.io/portfolio/)
+Open to remote contract opportunities in Brazil and internationally — [LinkedIn](https://www.linkedin.com/in/guilherme-morais-fullstack/) · [Portfolio](https://guilhermemorais23.github.io/portfolio/)
 
 ---
 
 <div align="center">
-  <i>Aprendendo, construindo e evoluindo através de projetos reais.</i>
+
+**Aberto a oportunidades remotas PJ/contrato no Brasil e no exterior.**
+
+[LinkedIn](https://www.linkedin.com/in/guilherme-morais-fullstack/) · [Portfólio](https://guilhermemorais23.github.io/portfolio/) · [E-mail](mailto:guilherme.morais23@outlook.com)
+
 </div>
